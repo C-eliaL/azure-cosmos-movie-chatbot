@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 虛擬環境
+.venv/
+venv/
+env/
+
+# IDE / 編輯器
+.vscode/
+.idea/
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# 環境設定（不要上傳真正的機密）
+.env
+
+# Gradio / 暫存檔
+*.log
+*.tmp
+
